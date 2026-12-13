@@ -95,12 +95,10 @@ button {
 
 @keyframes playful-face {
     0%, 100% {
-        transform: rotate(-3deg);
         opacity: 0.45;
     }
 
     50% {
-        transform: rotate(4deg);
         opacity: 0.7;
     }
 }
