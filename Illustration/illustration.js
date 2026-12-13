@@ -144,6 +144,11 @@ const illustrations2026 = [
         title: "Pumkin's family",
         description: "Jack O' lantern의 역사는 이들이 설명해 줄 것이다.",
         image: "illust-img/26-05.jpg"
+    },
+        {
+        title: "STILL DREAMING",
+        description: "진짜 꾸덕하고 진하고 달고 맛있는 것",
+        image: "illust-img/26-06.jpg"
     }
 ];
 
