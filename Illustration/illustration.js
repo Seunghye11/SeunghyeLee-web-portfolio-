@@ -149,6 +149,11 @@ const illustrations2026 = [
         title: "STILL DREAMING",
         description: "진짜 꾸덕하고 진하고 달고 맛있는 것",
         image: "illust-img/26-06.jpg"
+    },
+    {
+        title: "Is santa ai?",
+        description: "크리스마스 직업군들도 위태로운 상태",
+        image: "illust-img/26-07.jpg"
     }
 ];
 
